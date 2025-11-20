@@ -1,0 +1,11 @@
+{
+  "brand": "@samplebrand",
+  "totalReach": 85400,
+  "totalFollowers": 12500,
+  "avgEngagement": 4.2,
+  "reachChange": 2.5,
+  "followersChange": 1.4,
+  "engagementChange": 0.8,
+  "months": ["June", "July", "August"],
+  "reachByMonth": [23000, 28000, 34400]
+}
