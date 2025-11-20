@@ -1,0 +1,42 @@
+{
+  "brand": "@techbrand",
+  "totalReach": 129400,
+  "totalFollowers": 18200,
+  "avgEngagement": 3.9,
+  "reachChange": 4.1,
+  "followersChange": 2.2,
+  "engagementChange": -0.3,
+
+  "months": ["June", "July", "August", "September"],
+  "reachByMonth": [31000, 34200, 38000, 46300],
+
+  "impressions": {
+    "June": 54000,
+    "July": 62000,
+    "August": 68000,
+    "September": 75200
+  },
+
+  "profileViews": {
+    "June": 2100,
+    "July": 2450,
+    "August": 2600,
+    "September": 3150
+  },
+
+  "topPosts": [
+    {
+      "id": "P101",
+      "likes": 5400,
+      "comments": 310,
+      "reach": 23000
+    },
+    {
+      "id": "P102",
+      "likes": 4700,
+      "comments": 190,
+      "reach": 19800
+    }
+  ]
+}
+
